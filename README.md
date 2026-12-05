@@ -92,12 +92,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0876-middle-of-the-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0876-middle-of-the-linked-list) |
 ## Breadth-First Search
 |  |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0073-set-matrix-zeroes) |
+| [0141-linked-list-cycle](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -217,4 +220,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
