@@ -27,7 +27,6 @@ class Solution {
             ArrayList<Integer> res = new ArrayList<>();
             for(int i = 0; i < n; i++){
                 TreeNode nn = q.poll();
-
                 res.add(nn.val);
                 if(nn.left != null){
                     q.add(nn.left);
