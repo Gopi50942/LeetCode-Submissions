@@ -4,9 +4,9 @@ class Solution {
      
         while(k>0){
               int[]arr=new int[n];
-        for(int i=0;i<n;i++){
-            arr[i]=nums[i];
-        }
+            for(int i=0;i<n;i++){
+                arr[i]=nums[i];
+            }
             for(int i=0;i< n;i++){
                 if(i>0 && nums[i]>nums[i-1]){
                     arr[i]++;
