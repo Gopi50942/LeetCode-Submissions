@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0876-middle-of-the-linked-list) |
 ## Two Pointers
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0146-lru-cache) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -232,4 +234,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
