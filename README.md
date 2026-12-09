@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0208-implement-trie-prefix-tree) |
 | [0412-fizz-buzz](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0412-fizz-buzz) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Simulation
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0146-lru-cache) |
+| [0208-implement-trie-prefix-tree](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0208-implement-trie-prefix-tree) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0146-lru-cache) |
+| [0208-implement-trie-prefix-tree](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0208-implement-trie-prefix-tree) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -266,4 +269,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0572-subtree-of-another-tree) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
