@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0200-number-of-islands) |
 | [0414-third-maximum-number](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0435-non-overlapping-intervals) |
 | [0477-total-hamming-distance](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0477-total-hamming-distance) |
 | [0704-binary-search](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0704-binary-search) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0435-non-overlapping-intervals) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Linked List
 |  |
@@ -279,4 +282,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0208-implement-trie-prefix-tree) |
+## Greedy
+|  |
+| ------- |
+| [0435-non-overlapping-intervals](https://github.com/Gopi50942/LeetCode-Submissions/tree/master/0435-non-overlapping-intervals) |
 <!---LeetCode Topics End-->
